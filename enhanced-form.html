@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A web page demonstrating the use of HTML5 lists, tables, media, and a complete form with native validation.">
+    <meta name="keywords" content="HTML5, forms, lists, tables, media, validation, semantic HTML">
+    <title>Enhanced HTML5 & Forms</title>
+</head>
+<body>
+
+    <header>
+        <h1>Assignment: Enhancing HTML5 Content & Mastering Forms</h1>
+        <p>This page demonstrates key HTML5 features, including lists, tables, and media, culminating in a user-friendly and accessible form.</p>
+    </header>
+
+    <main>
+        <section id="lists-and-tables">
+            <h2>Lists & Tables</h2>
+            
+            <h3>Example List</h3>
+            <p>Here is a list of common programming languages:</p>
+            <ul>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>C++</li>
+                <li>Ruby</li>
+            </ul>
+
+            <h3>Example Table</h3>
+            <p>A table to display a simple class schedule:</p>
+            <table>
+                <caption>Weekly Class Schedule</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Time</th>
+                        <th scope="col">Monday</th>
+                        <th scope="col">Wednesday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">9:00 AM</th>
+                        <td>Math</td>
+                        <td>Physics</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10:30 AM</th>
+                        <td>English</td>
+                        <td>History</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1:00 PM</th>
+                        <td>Chemistry</td>
+                        <td>Biology</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">All classes are subject to change.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="media">
+            <h2>Media Content</h2>
+            
+            <h3>Embedded Image</h3>
+            <img src="https://via.placeholder.com/600x400" alt="A placeholder image for demonstration purposes.">
+            
+            <h3>Embedded Video</h3>
+            <video controls>
+                <source src="your-video.mp4" type="video/mp4">
+                <p>Your browser does not support the video tag. Please use a modern browser like Chrome, Firefox, or Safari.</p>
+            </video>
+        </section>
+
+        <section id="html5-form">
+            <h2>User Registration Form</h2>
+            <p>Please fill out the form below to register. All fields are required unless otherwise noted.</p>
+            
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="fullName">Full Name:</label><br>
+                        <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                    </p>
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="johndoe@example.com" autocomplete="email">
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number:</label><br>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Details</legend>
+                    <p>
+                        <label for="username">Username:</label><br>
+                        <input type="text" id="username" name="username" readonly value="auto-generated-username">
+                    </p>
+                    <p>
+                        <label for="password">Password:</label><br>
+                        <input type="password" id="password" name="password" required minlength="8" placeholder="Must be at least 8 characters">
+                    </p>
+                    <p>
+                        <label for="accountType">Account Type:</label><br>
+                        <select id="accountType" name="accountType">
+                            <option value="basic">Basic</option>
+                            <option value="premium">Premium</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <p>
+                        <label for="comments">Comments:</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Optional comments..."></textarea>
+                    </p>
+                </fieldset>
+                
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 HTML5 & Forms Assignment. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
